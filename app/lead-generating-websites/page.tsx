@@ -83,6 +83,14 @@ const system = [
 
 const caseStudies = [
   {
+    name: 'Lloyd Lundie',
+    url: 'https://www.lloydlundie.co.uk/',
+    sector: 'Home extensions — Kent & Medway',
+    built: 'Full website rebuild, extension cost calculator, service and Kent area pages, SEO guides, and business listings across UK directories.',
+    result:
+      'Rebuilt for search and local visibility — homeowners looking for a Kent extension builder now land on service pages, area pages and listings that match the work Lloyd actually does.',
+  },
+  {
     name: 'Tenanclean',
     url: 'https://tenanclean.com',
     sector: 'End of tenancy cleaning — London',
@@ -335,7 +343,7 @@ export default function LeadGeneratingWebsitesPage() {
               We&apos;ve done this before. Here&apos;s the proof.
             </h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {caseStudies.map((c) => (
               <div
                 key={c.name}
@@ -468,7 +476,7 @@ export default function LeadGeneratingWebsitesPage() {
                 href: '/portfolio',
                 tag: 'Our Work',
                 title: 'Web Design & Development Portfolio',
-                excerpt: 'See the Tenanclean and Fyrup builds in detail — calculators, integrations, admin modules and all.',
+                excerpt: 'See the Lloyd Lundie, Tenanclean and Fyrup builds in detail — rebuilds, calculators, listings and all.',
               },
             ].map((article) => (
               <Link

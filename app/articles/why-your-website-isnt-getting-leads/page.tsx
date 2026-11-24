@@ -226,7 +226,7 @@ export default function WhyNoLeadsArticle() {
                   href: '/portfolio',
                   tag: 'Our Work',
                   title: 'Web Design & Development Portfolio',
-                  excerpt: 'The Tenanclean and Fyrup builds in detail — calculators, integrations, and results.',
+                  excerpt: 'The Lloyd Lundie, Tenanclean and Fyrup builds in detail — rebuilds, calculators, listings and results.',
                 },
               ].map((article) => (
                 <Link

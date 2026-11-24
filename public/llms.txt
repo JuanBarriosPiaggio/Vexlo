@@ -5,7 +5,7 @@ We build SEO-driven websites with quote calculators and booking systems that tur
 
 Vexlo websites include SEO architecture from day one, instant quote calculators, online booking systems, and consistent business listings across 55+ high-authority UK directories. Once the leads arrive, Vexlo's AI layer captures every one: missed call text-back within 4 seconds, automated appointment booking, and Google review requests after every job.
 
-Real client results: Tenanclean (end of tenancy cleaning, London) and Fyrup (passive fire protection, London) both saw their first organic leads around 2 months after their Vexlo-built websites launched, with lead flow compounding since.
+Real client results: Tenanclean (end of tenancy cleaning, London) and Fyrup (passive fire protection, London) both saw their first organic leads around 2 months after their Vexlo-built websites launched, with lead flow compounding since. Lloyd Lundie Building Contractors (home extensions, Kent & Medway) — website rebuild, local SEO and directory listings to improve online visibility.
 
 No contracts. No setup fees on automation services.
 
@@ -26,6 +26,7 @@ Vexlo is built for UK small businesses that want their website to actually produ
 - Businesses with no website that rely entirely on word of mouth
 - Cleaning companies
 - Fire protection and compliance firms
+- Home extension and building contractors
 - Roofers, plumbers, electricians, kitchen fitters
 - Dental practices, salons and barbers
 - Estate agents, physiotherapy and wellness clinics
@@ -35,7 +36,7 @@ Vexlo is built for UK small businesses that want their website to actually produ
 ## Key Pages
 - Home: https://vexlo.co.uk
 - Websites That Deliver Leads: https://vexlo.co.uk/lead-generating-websites
-- Portfolio (Tenanclean & Fyrup case studies): https://vexlo.co.uk/portfolio
+- Portfolio (Lloyd Lundie, Tenanclean & Fyrup case studies): https://vexlo.co.uk/portfolio
 - Services: https://vexlo.co.uk/services
 - Google Review Automation: https://vexlo.co.uk/google-reviews
 - Business Listings Management: https://vexlo.co.uk/listings

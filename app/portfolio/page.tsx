@@ -32,6 +32,47 @@ export const metadata: Metadata = {
 
 const projects = [
   {
+    name: 'Lloyd Lundie',
+    url: 'https://www.lloydlundie.co.uk/',
+    displayUrl: 'lloydlundie.co.uk',
+    tag: 'Home Extensions — Kent & Medway',
+    tagline: 'High-end home extensions with a 10-year guarantee',
+    image: '/images/portfolio-lloyd-lundie.webp',
+    imageWidth: 1000,
+    imageHeight: 625,
+    description:
+      'Lloyd Lundie Building Contractors is a family-run builder in Kent and Medway, specialising in high-end home extensions, kitchen renovations, loft conversions and orangeries. We rebuilt their website, set up the SEO, and listed them across directories so homeowners searching for an extension in Kent can actually find them.',
+    gradient: 'linear-gradient(135deg, #0b1c2e, #1a3a52)',
+    accent: '#eab308',
+    deliverables: [
+      {
+        icon: '🖥️',
+        title: 'Full Website Rebuild',
+        detail:
+          'A conversion-focused site for a 30-year family firm — service pages for extensions, kitchens, loft conversions and more, a free-quote flow, and an extension cost calculator so visitors can size the job before they call.',
+      },
+      {
+        icon: '📈',
+        title: 'Local SEO Architecture',
+        detail:
+          'Kent and Medway area pages (Medway, Gillingham, Maidstone, Ashford, Canterbury and the rest of the coverage map), plus a library of guides targeting the searches homeowners actually make — costs, planning permission, single-storey vs two-storey.',
+      },
+      {
+        icon: '📍',
+        title: 'Business Listings',
+        detail:
+          'Consistent name, address and phone across the directories that feed Google — so local search and Maps results point to the same business, not a mess of old listings.',
+      },
+      {
+        icon: '🧮',
+        title: 'Extension Cost Calculator',
+        detail:
+          'A quote estimator on the site so a homeowner can get a feel for budget before the free site visit — fewer tyre-kickers, more serious enquiries.',
+      },
+    ],
+    stack: ['Website rebuild', 'Local SEO', 'Area pages', 'Extension calculator', 'Business listings'],
+  },
+  {
     name: 'Fyrup',
     url: 'https://fyrup.co.uk',
     displayUrl: 'fyrup.co.uk',

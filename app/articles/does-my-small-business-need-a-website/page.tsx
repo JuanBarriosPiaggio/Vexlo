@@ -129,7 +129,7 @@ export default function NeedAWebsiteArticle() {
           </p>
 
           <h2 style={{ color: '#fff', fontSize: '1.6rem', fontFamily: 'var(--font-display)', marginTop: '2.5rem', marginBottom: '1rem' }}>
-            What actually happened for two businesses like yours
+            What actually happened for businesses like yours
           </h2>
           <p>
             <a href="https://tenanclean.com" target="_blank" rel="noopener noreferrer" style={{ color: '#d97706', fontWeight: 700 }}>Tenanclean</a> is an end of tenancy cleaning company in London. We built their website with a custom quote calculator — customers select their property size and services, get a fixed price on the spot, and book online. Both the customer and the owner receive automatic email confirmations. Their first organic lead arrived about 2 months after launch, and the calculator is now where their website enquiries come from.
@@ -138,7 +138,10 @@ export default function NeedAWebsiteArticle() {
             <a href="https://fyrup.co.uk" target="_blank" rel="noopener noreferrer" style={{ color: '#d97706', fontWeight: 700 }}>Fyrup</a> is a passive fire protection firm, also in London. Their site includes borough-level area pages, an SEO article library, and a full Simpro integration so enquiries flow straight into their job management system. Same pattern: first organic leads at around the 2-month mark, growing since.
           </p>
           <p style={{ marginTop: '1rem' }}>
-            Neither business had magic. They had websites engineered to be found and to convert — and a couple of months of patience while Google caught up. You can see both builds in detail in our{' '}
+            <a href="https://www.lloydlundie.co.uk/" target="_blank" rel="noopener noreferrer" style={{ color: '#d97706', fontWeight: 700 }}>Lloyd Lundie Building Contractors</a> is a family-run extension builder in Kent and Medway. We rebuilt their website, set up the SEO, and listed them across directories so homeowners searching for an extension can actually find them.
+          </p>
+          <p style={{ marginTop: '1rem' }}>
+            None of this is magic. They had websites engineered to be found and to convert — and, for the new builds, a couple of months of patience while Google caught up. You can see the builds in detail in our{' '}
             <Link href="/portfolio" style={{ color: '#d97706', fontWeight: 700 }}>portfolio</Link>.
           </p>
 
