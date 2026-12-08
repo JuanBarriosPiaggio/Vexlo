@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Kitchen Fitters | Never Lose a High-Value Enquiry | Vexlo',
+  title: 'AI Receptionist for Kitchen Fitters UK',
   description:
     "Kitchen fitting enquiries are worth £5,000–£25,000. Vexlo's AI texts back every missed call in seconds, books the consultation, and chases Google reviews — so you never lose a job to a slow response.",
   keywords: [

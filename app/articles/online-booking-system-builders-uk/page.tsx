@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Online Booking Systems for Builders UK: Fill Your Diary Without Phone Tag | Vexlo',
+  title: 'Online Booking Systems for Builders UK',
   description: 'Builders spend hours every week chasing quotes and arranging appointments by phone. Online booking automation fills your diary while you focus on the build.',
   keywords: [
     'online booking system builders UK',

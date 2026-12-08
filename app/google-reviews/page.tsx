@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Automated Google Reviews for UK Businesses | Vexlo',
+  title: 'Automated Google Reviews for UK Businesses',
   description:
     'Vexlo automatically requests Google reviews after every completed job and replies to every review — putting your reputation on autopilot. Get more 5-star reviews without lifting a finger.',
   keywords: [

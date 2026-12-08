@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Why Your Website Isn\u2019t Getting Leads (And How to Fix It) | Vexlo',
+  title: 'Why Your Website Isn\u2019t Getting Leads (and the Fix)',
   description:
     'Your website looks fine but never produces enquiries? Here are the five real reasons most UK small business websites generate zero leads — and exactly what a lead-generating website does differently.',
   keywords: [

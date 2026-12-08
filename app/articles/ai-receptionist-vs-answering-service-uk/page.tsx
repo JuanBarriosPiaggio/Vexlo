@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist vs Answering Service UK: Which Is Better for Trades? | Vexlo',
+  title: 'AI Receptionist vs Answering Service (UK)',
   description: 'Comparing AI receptionist tools vs traditional answering services for UK tradespeople. Cost, speed, availability, and ROI — everything you need to make the right choice.',
   keywords: [
     'AI receptionist vs answering service UK',

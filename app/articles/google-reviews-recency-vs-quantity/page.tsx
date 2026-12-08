@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Google Reviews: Why Recency Beats Quantity Every Time | Vexlo',
+  title: 'Google Reviews: Why Recency Beats Quantity',
   description: 'Google puts more weight on recent reviews than total review count. Here\'s the evidence, how Google\'s algorithm actually works, and what it means for your business.',
   keywords: [
     'Google reviews recency vs quantity',

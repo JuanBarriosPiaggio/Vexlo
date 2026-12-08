@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Physio & Wellness Clinics | Never Miss a New Patient | Vexlo',
+  title: 'AI Receptionist for Physio & Wellness Clinics',
   description:
     "Patients don't book twice if you miss their call. Vexlo's AI texts back every missed call in seconds, books the appointment, and builds your Google reviews — without extra receptionist time.",
   keywords: [

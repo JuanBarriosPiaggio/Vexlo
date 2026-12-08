@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Why Consistent Business Listings Matter for UK Local Search | Vexlo',
+  title: 'Why Consistent Listings Matter for UK Local SEO',
   description:
     'Inconsistent NAP data across directories confuses Google and costs you ranking. Here is why consistent business listings are one of the highest-impact, lowest-effort SEO wins available to UK small businesses.',
   keywords: [

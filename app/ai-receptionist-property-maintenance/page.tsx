@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Property Maintenance Companies | Tenant Request Automation | Vexlo',
+  title: 'AI Receptionist for Property Maintenance',
   description:
     "Vexlo's AI receptionist handles tenant maintenance requests, landlord enquiries, and service scheduling automatically — helping UK property maintenance companies respond faster and win more contracts.",
   keywords: [

@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Vexlo',
+  title: 'Terms of Service',
   description: 'Terms of Service for Vexlo AI automation services — missed call text-back, automated booking, Google review automation, and business listings management for UK businesses.',
   robots: { index: true, follow: true },
   alternates: { canonical: `${siteUrl}/terms` },

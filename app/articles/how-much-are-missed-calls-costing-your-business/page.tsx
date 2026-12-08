@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'How Much Are Missed Calls Costing Your UK Business? (The Real Numbers) | Vexlo',
+  title: 'How Much Do Missed Calls Cost UK Businesses?',
   description: 'Most UK trades and small businesses have no idea how much revenue they\'re losing to missed calls. Here\'s how to calculate your true missed call cost — and what to do about it.',
   keywords: [
     'how much do missed calls cost UK business',

@@ -4,11 +4,11 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Articles — Websites, Lead Generation & Automation for UK Small Businesses | Vexlo',
+  title: 'Articles: Lead Generation & Automation Guides',
   description: 'Practical guides on lead-generating websites, local SEO, Google reviews, missed call automation, and appointment booking for UK small businesses and tradespeople.',
   alternates: { canonical: `${siteUrl}/articles` },
   openGraph: {
-    title: 'Articles — Websites, Lead Generation & Automation for UK Small Businesses | Vexlo',
+    title: 'Articles: Lead Generation & Automation Guides | Vexlo',
     description: 'Practical guides on lead-generating websites, local SEO, Google reviews, missed call automation, and appointment booking for UK small businesses and tradespeople.',
     url: `${siteUrl}/articles`,
     images: [{ url: `${siteUrl}/vexlo_logo.png`, width: 1200, height: 630, alt: 'Vexlo Articles' }],

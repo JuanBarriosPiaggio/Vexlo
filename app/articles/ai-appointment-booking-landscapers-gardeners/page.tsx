@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Appointment Booking for Landscapers and Gardeners UK: Book More Jobs | Vexlo',
+  title: 'AI Booking for Landscapers & Gardeners UK',
   description: 'Landscapers and gardeners spend too much time on the phone arranging quotes. AI appointment booking fills your schedule while you\'re out doing the work.',
   keywords: [
     'AI appointment booking landscapers UK',

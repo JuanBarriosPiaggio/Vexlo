@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Services — Lead Generating Websites, SEO & Business Automation | Vexlo',
+  title: 'Services: Lead-Gen Websites, SEO & Automation',
   description: "Explore Vexlo's services: lead-generating website design with quote calculators and booking systems, business listings management, missed call text-back, Google review automation, and custom workflow automation for UK small businesses.",
   keywords: [
     'lead generating website design UK',

@@ -14,6 +14,7 @@ export default function Footer() {
         <Link href="/lead-generating-websites" className="hover:text-white transition-colors">Websites</Link>
         <Link href="/services" className="hover:text-white transition-colors">Services</Link>
         <Link href="/portfolio" className="hover:text-white transition-colors">Portfolio</Link>
+        <Link href="/pricing" className="hover:text-white transition-colors">Pricing</Link>
         <Link href="/about" className="hover:text-white transition-colors">About</Link>
         <Link href="/enquiry" className="hover:text-white transition-colors">Enquiry</Link>
         <Link href="/privacy" className="hover:text-white transition-colors">Privacy</Link>

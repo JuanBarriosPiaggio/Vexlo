@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Google Review Ranking Factors Explained: What Actually Moves the Needle | Vexlo',
+  title: 'Google Review Ranking Factors Explained',
   description: 'A complete breakdown of every Google review ranking factor — recency, volume, star rating, velocity, keyword content, response rate — and how each one affects your local position.',
   keywords: [
     'Google review ranking factors UK',

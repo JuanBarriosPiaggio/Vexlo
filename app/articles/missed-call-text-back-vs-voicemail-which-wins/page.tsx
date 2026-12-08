@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Missed Call Text Back vs Voicemail: Which Converts More Customers? | Vexlo',
+  title: 'Missed Call Text Back vs Voicemail: Which Wins?',
   description: 'Head-to-head: automated missed call text back vs traditional voicemail for UK small businesses. Which gets more callbacks, better conversions, and more jobs?',
   keywords: [
     'missed call text back vs voicemail UK',

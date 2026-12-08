@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'How to Get More Google Reviews for Your Trades Business (Without Begging) | Vexlo',
+  title: 'How to Get More Google Reviews as a Tradesperson',
   description: 'UK tradespeople who consistently get Google reviews win more local search traffic and more jobs. Here\'s the practical, ethical approach that actually works — and how to automate it.',
   keywords: [
     'how to get more Google reviews trades UK',

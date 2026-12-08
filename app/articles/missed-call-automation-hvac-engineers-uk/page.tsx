@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Missed Call Automation for HVAC Engineers UK: Stop Losing Contracts | Vexlo',
+  title: 'Missed Call Automation for HVAC Engineers UK',
   description: 'HVAC engineers miss high-value service contracts every day due to unanswered calls. Learn how missed call automation fills your diary while you\'re out on jobs.',
   keywords: [
     'missed call automation HVAC engineers UK',

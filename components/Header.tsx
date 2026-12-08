@@ -12,6 +12,7 @@ const navLinks = [
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/google-reviews', label: 'Reviews' },
   { href: '/listings', label: 'Listings' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/articles', label: 'Articles' },
   { href: '/about', label: 'About' },
 ] as const
@@ -60,7 +61,7 @@ export default function Header() {
         </Link>
 
         {!isOnboarding && (
-        <div className="hidden md:flex items-center gap-8 text-sm font-medium" style={{ color: '#888' }}>
+        <div className="hidden lg:flex items-center gap-5 xl:gap-8 text-sm font-medium whitespace-nowrap" style={{ color: '#888' }}>
           {navLinks.map(({ href, label }) => (
             <Link key={href} href={href} className="transition-colors hover:text-white">
               {label}
@@ -73,7 +74,7 @@ export default function Header() {
         <div className="flex items-center gap-3">
           <button
             type="button"
-            className="md:hidden p-2 -mr-1 rounded transition-colors hover:bg-white/5"
+            className="lg:hidden p-2 -mr-1 rounded transition-colors hover:bg-white/5"
             style={{ color: '#e8e8e8' }}
             aria-expanded={open}
             aria-controls={menuId}
@@ -111,7 +112,7 @@ export default function Header() {
         role="dialog"
         aria-modal="true"
         aria-label="Site navigation"
-        className={`fixed inset-0 z-40 md:hidden transition-[visibility,opacity] duration-200 ${
+        className={`fixed inset-0 z-40 lg:hidden transition-[visibility,opacity] duration-200 ${
           open ? 'visible opacity-100' : 'invisible opacity-0 pointer-events-none'
         }`}
       >

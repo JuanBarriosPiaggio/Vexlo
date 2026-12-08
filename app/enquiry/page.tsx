@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LeadConnectorBooking from '@/components/LeadConnectorBooking'
 
 export const metadata: Metadata = {
-  title: 'Book a Free Demo | Vexlo',
+  title: 'Book a Free Demo',
   description:
     "Schedule a free demo with Vexlo. See how AI automation can capture every lead for your trades or clinic business.",
   keywords: ['Vexlo demo', 'book Vexlo', 'AI automation demo UK', 'contact Vexlo'],

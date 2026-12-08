@@ -5,7 +5,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'About — Vexlo Builds Websites That Deliver Leads',
+  title: 'About Us — We Build Websites That Deliver Leads',
   description: 'Meet the team behind Vexlo. We build SEO-driven websites with quote calculators and booking systems that turn Google searches into enquiries for UK small businesses.',
   keywords: ['about Vexlo', 'lead generating websites UK', 'Juan Barrios Vexlo', 'web design for small business UK'],
   alternates: { canonical: `${siteUrl}/about` },

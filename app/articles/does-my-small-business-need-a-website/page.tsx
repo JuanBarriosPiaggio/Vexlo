@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Does My Small Business Need a Website? An Honest Answer for UK Businesses | Vexlo',
+  title: 'Does My Small Business Need a Website? (UK)',
   description:
     'Running on word of mouth and think a website is optional? Here is what being invisible online actually costs a UK small business — and what a lead-generating website changes, with real client timelines.',
   keywords: [

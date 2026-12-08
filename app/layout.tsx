@@ -49,16 +49,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_GB',
-    url: siteUrl,
+    // No url/title/description here: pages without their own openGraph
+    // fall back to their own title and description instead of the homepage's.
     siteName: 'Vexlo',
-    title: 'Vexlo — Websites That Deliver Leads for UK Small Businesses',
-    description: 'We build SEO-driven websites with quote calculators and booking systems that turn Google searches into enquiries — then our AI captures every call, books the job, and chases the review. Built for UK small businesses.',
     images: [{ url: `${siteUrl}/vexlo_logo.png`, width: 1200, height: 630, alt: 'Vexlo — Websites That Deliver Leads' }],
   },
   twitter: {
+    // No title/description here: Next.js fills them from each page's openGraph.
     card: 'summary_large_image',
-    title: 'Vexlo — Websites That Deliver Leads',
-    description: 'We build SEO-driven websites with quote calculators and booking systems that turn Google searches into enquiries — then our AI captures every call, books the job, and chases the review. Built for UK small businesses.',
     images: [`${siteUrl}/vexlo_logo.png`],
     creator: '@juan_barrios_p',
   },

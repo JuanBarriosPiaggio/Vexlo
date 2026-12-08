@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'What to Say in a Missed Call Text Back: SMS Templates That Actually Work | Vexlo',
+  title: 'Missed Call Text Back: What to Say + SMS Templates',
   description: 'The words in your missed call text back SMS make or break the conversion. Get proven templates for trades and service businesses — plus the psychology of why they work.',
   keywords: [
     'missed call text back SMS templates UK',

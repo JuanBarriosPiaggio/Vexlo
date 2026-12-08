@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Automated Appointment Booking for Tradespeople: Book More Jobs While You Work | Vexlo',
+  title: 'Automated Appointment Booking for Tradespeople',
   description: 'Stop playing phone tag to arrange quotes and surveys. Automated booking lets customers self-schedule directly into your calendar — no back-and-forth required.',
   keywords: [
     'automated appointment booking for tradespeople',

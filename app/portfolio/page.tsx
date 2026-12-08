@@ -5,7 +5,7 @@ import Image from 'next/image'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Web Design & Development Portfolio | Bespoke Websites for UK Businesses | Vexlo',
+  title: 'Web Design Portfolio: UK Small Business Websites',
   description:
     'See the websites Vexlo has designed and built for UK businesses — including bespoke booking systems, Simpro integrations, custom admin modules, and SEO-optimised sites that generate leads.',
   keywords: [

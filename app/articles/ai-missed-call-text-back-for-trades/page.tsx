@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Missed Call Text-Back for Trades: Stop Losing Jobs to Voicemail | Vexlo',
+  title: 'AI Missed Call Text-Back for Trades: Stop Lost Jobs',
   description: 'Every missed call is a potential job lost. Learn how AI text-back automation responds to missed calls in under 4 seconds — capturing leads 24/7 while you focus on the work.',
   keywords: [
     'AI missed call text back for trades',

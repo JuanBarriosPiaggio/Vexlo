@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'How to Set Up SMS Auto-Reply for Missed Calls: UK Small Business Guide | Vexlo',
+  title: 'How to Set Up SMS Auto-Reply for Missed Calls',
   description: 'Step-by-step guide to setting up an SMS auto-reply for missed calls for UK small businesses and tradespeople. No technical knowledge required.',
   keywords: [
     'SMS auto reply setup missed calls UK',

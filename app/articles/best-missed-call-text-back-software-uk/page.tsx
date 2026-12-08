@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Best Missed Call Text Back Software for UK Businesses 2025 | Vexlo',
+  title: 'Best Missed Call Text Back Software UK',
   description: 'Comparing the best missed call text back software for UK small businesses and tradespeople. Features, pricing, and what to look for before you buy.',
   keywords: [
     'best missed call text back software UK',

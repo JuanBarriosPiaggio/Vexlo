@@ -5,7 +5,7 @@ import PricingCalculator from '@/components/PricingCalculator'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Pricing',
+  title: 'Pricing: AI Receptionist & Automation Plans',
   description:
     'Simple, transparent pricing for Vexlo AI automation — Starter and Pro packages for UK trades, clinics and service businesses. No contracts. No setup fees.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${siteUrl}/pricing` },
   openGraph: {
-    title: 'Pricing | Vexlo',
+    title: 'Pricing: AI Receptionist & Automation Plans | Vexlo',
     description:
       'Simple, transparent pricing for UK trades, clinics and service businesses. AI automation from £297/month — No contracts. No setup fees.',
     url: `${siteUrl}/pricing`,

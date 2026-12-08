@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'How to Auto-Reply to Missed Calls Without an Answering Service | Vexlo',
+  title: 'Auto-Reply to Missed Calls, No Answering Service',
   description: 'You don\'t need a £200/month answering service to handle missed calls professionally. Here\'s how to auto-reply to every missed call without staff or expensive services.',
   keywords: [
     'auto reply missed calls without answering service',

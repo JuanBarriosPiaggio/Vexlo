@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Automated Follow-Up After a Missed Call: Turn Cold Leads Hot Again | Vexlo',
+  title: 'Automated Follow-Up After a Missed Call',
   description: 'Most businesses send one text and hope. Automated follow-up sequences recover leads that didn\'t respond first time — turning cold missed calls into booked jobs.',
   keywords: [
     'automated follow up after missed call UK',

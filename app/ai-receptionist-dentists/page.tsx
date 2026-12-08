@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Dental Clinics | Appointment Booking Automation | Vexlo',
+  title: 'AI Receptionist for Dental Clinics UK',
   description:
     "Vexlo's AI receptionist handles dental appointment bookings, patient enquiries, and Google review requests automatically — freeing your front desk team and reducing missed appointments.",
   keywords: [

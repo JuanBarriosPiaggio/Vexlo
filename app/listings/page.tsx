@@ -5,7 +5,7 @@ import Script from 'next/script'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Business Listings Management for UK Small Businesses | Vexlo',
+  title: 'Business Listings Management for UK Small Businesses',
   description:
     'Vexlo audits and manages your business listings across 55+ high-authority UK directories — ensuring your name, address, and phone are consistent everywhere Google looks. More visibility. More calls.',
   keywords: [

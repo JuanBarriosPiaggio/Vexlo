@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'How to Automatically Request Google Reviews After Every Job | Vexlo',
+  title: 'Automatically Request Google Reviews After Every Job',
   description: 'Set up automated Google review requests that fire after every completed job. Never forget to ask for a review again — and build your ranking automatically.',
   keywords: [
     'automated Google review requests after job',

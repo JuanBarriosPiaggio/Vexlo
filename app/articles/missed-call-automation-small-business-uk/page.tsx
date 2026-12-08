@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Missed Call Automation for Small Businesses in the UK: The Complete Guide | Vexlo',
+  title: 'Missed Call Automation for UK Small Businesses',
   description: 'UK small businesses lose thousands of pounds each month to unanswered calls. This guide explains how missed call automation works, what it costs, and why the ROI is immediate.',
   keywords: [
     'missed call automation for small business UK',

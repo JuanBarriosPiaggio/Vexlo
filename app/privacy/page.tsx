@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Vexlo AI Automation',
+  title: 'Privacy Policy',
   description: 'Privacy policy for Vexlo AI automation services. GDPR compliant data handling for UK businesses.',
   robots: { index: true, follow: true },
   alternates: { canonical: `${siteUrl}/privacy` },

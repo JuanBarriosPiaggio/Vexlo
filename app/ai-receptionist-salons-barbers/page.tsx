@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Beauty Salons & Barbers | Automated Appointment Booking | Vexlo',
+  title: 'AI Receptionist for Salons & Barbers',
   description:
     "Vexlo's AI receptionist books appointments for your salon or barbershop 24/7 — so you never miss a booking while you're with a client. Automated reminders and Google review requests included.",
   keywords: [

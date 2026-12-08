@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Estate Agents | Capture Every Property Enquiry | Vexlo',
+  title: 'AI Receptionist for Estate Agents UK',
   description:
     "Vexlo's AI receptionist captures property enquiries 24/7 — from buyers, sellers, and landlords — so your estate agency never misses a valuable lead. Missed call text-back and CRM automation for UK estate agents.",
   keywords: [

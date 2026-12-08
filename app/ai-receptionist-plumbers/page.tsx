@@ -4,7 +4,7 @@ import NichePage from '@/components/NichePage'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'AI Receptionist for Plumbers & Heating Engineers | Never Miss an Emergency Call | Vexlo',
+  title: 'AI Receptionist for Plumbers & Heating Engineers',
   description:
     "Vexlo's AI receptionist answers emergency plumbing and heating calls 24/7 — capturing every lead while you're on the tools. Missed call text-back and Google review automation for UK plumbers.",
   keywords: [

@@ -4,7 +4,7 @@ import Link from 'next/link'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://vexlo.co.uk'
 
 export const metadata: Metadata = {
-  title: 'Missed Call Automation for Cleaning Companies UK: Fill Your Schedule Automatically | Vexlo',
+  title: 'Missed Call Automation for Cleaning Companies',
   description: 'Cleaning companies lose recurring contracts every week to missed calls. Learn how automated text back and booking fills your schedule while your team is out cleaning.',
   keywords: [
     'missed call automation cleaning companies UK',
