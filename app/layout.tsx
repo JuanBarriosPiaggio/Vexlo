@@ -89,6 +89,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               url: siteUrl,
               logo: `${siteUrl}/vexlo_logo.png`,
               description: 'We build SEO-driven websites with quote calculators and booking systems that turn Google searches into enquiries — then our AI captures every call, books the job, and chases the review. Built for UK small businesses.',
+              telephone: '+44 7497 612507',
               address: { '@type': 'PostalAddress', addressCountry: 'GB' },
               areaServed: { '@type': 'Country', name: 'United Kingdom' },
               serviceType: 'Web Design & Business Automation Services',
