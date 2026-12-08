@@ -16,7 +16,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: ['/', '/app-ads.txt'],
-        disallow: ['/api/', '/onboarding', '/onboarding/'],
+        disallow: ['/api/', '/onboarding', '/onboarding/', '/client/', '/client'],
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,

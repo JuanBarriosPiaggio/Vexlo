@@ -31,6 +31,15 @@ const nextConfig = {
   async headers() {
     return [
       {
+        source: '/client/:path*',
+        headers: [
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow, noarchive',
+          },
+        ],
+      },
+      {
         source: '/app-ads.txt',
         headers: [
           {
